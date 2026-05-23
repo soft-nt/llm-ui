@@ -1,0 +1,13 @@
+{
+  "hotelId": "HTL-00142",
+  "hotelName": "The Grand Meridian",
+  "currentPrice": 189,
+  "priceHistory": [
+    { "date": "2025-12-01T00:00:00.000Z", "price": 210 },
+    { "date": "2026-01-01T00:00:00.000Z", "price": 195 },
+    { "date": "2026-02-01T00:00:00.000Z", "price": 175 },
+    { "date": "2026-03-01T00:00:00.000Z", "price": 162 },
+    { "date": "2026-04-01T00:00:00.000Z", "price": 178 },
+    { "date": "2026-05-01T00:00:00.000Z", "price": 189 }
+  ]
+}
